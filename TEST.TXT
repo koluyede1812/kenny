@@ -11,3 +11,4 @@ Resources:
       SecurityGroupIds:
         - sg-0123456789abcdef0
       SubnetId: subnet-0123456789abcdef0
+--cloudformation template for ec2
